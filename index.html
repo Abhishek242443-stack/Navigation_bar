@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Abhishek Sahani | Navigation Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background: #f5f7fb;
+            color: #1e2a3a;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem 3rem;
+            flex: 1;
+        }
+
+        .nav-bar {
+            background: #ffffff;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.02);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(0px);
+            border-bottom: 1px solid #e9edf2;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.75rem 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-menu li a {
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.7rem 1.6rem;
+            border-radius: 60px;
+            background: transparent;
+            color: #2c3e50;
+            transition: all 0.25s ease-in-out;
+            letter-spacing: 0.3px;
+        }
+
+        .nav-menu li a:hover {
+            background: #eef2f8;
+            color: #0f2b3d;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-menu li a.active {
+            background: #e7edf8;
+            color: #1a5d8f;
+            box-shadow: inset 0 0 0 1px #cddfe7, 0 2px 8px rgba(0, 0, 0, 0.02);
+        }
+
+        .nav-menu li a.active:hover {
+            background: #dee6f2;
+            transform: translateY(-1px);
+        }
+
+        .hero-card {
+            background: #ffffff;
+            border-radius: 2rem;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eef2f8;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1e4663, #2c7da0);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #2c4e6e;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .intro-text {
+            font-size: 1.05rem;
+            color: #2c3f4f;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #5b8cbc;
+            padding-left: 1.2rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #2c3f4f;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #1e4663;
+            margin: 1.5rem 0 1rem;
+            border-bottom: 3px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+
+        .skills-grid, .project-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .skill-tag {
+            background: #f0f4fa;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #2c5a7a;
+            border: 1px solid #e2e8f0;
+        }
+
+        .project-card {
+            background: #f8fafd;
+            border-radius: 1.2rem;
+            padding: 1rem 1.2rem;
+            flex: 1 1 280px;
+            border: 1px solid #e9edf2;
+            transition: transform 0.1s ease;
+        }
+
+        .project-card h3 {
+            color: #1e4663;
+            margin-bottom: 0.4rem;
+        }
+
+        .project-card p {
+            font-size: 0.9rem;
+            margin: 0.5rem 0;
+        }
+
+        .contact-info {
+            background: #f0f4fa;
+            border-radius: 1.5rem;
+            padding: 1.4rem;
+            margin: 1rem 0;
+        }
+
+        .contact-info a {
+            color: #2c7da0;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 1px dashed #bdd4e7;
+        }
+
+        .contact-info a:hover {
+            color: #1a5d8f;
+            border-bottom-style: solid;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            color: #6c7e91;
+            background: #ffffff;
+            margin-top: auto;
+            border-top: 1px solid #e9edf2;
+        }
+
+        @media (max-width: 640px) {
+            .nav-container { padding: 0.75rem 1rem; }
+            .nav-menu li a { padding: 0.5rem 1rem; font-size: 0.95rem; }
+            .hero-card { padding: 1.5rem; }
+            h1 { font-size: 1.9rem; }
+            .page-container { padding: 1rem 1.25rem 2rem; }
+            .section-title { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="nav-bar">
+    <div class="nav-container">
+        <ul class="nav-menu">
+            <li><a href="index.html" class="active">🏠 Home</a></li>
+            <li><a href="about.html">📖 About</a></li>
+            <li><a href="contact.html">📞 Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="page-container">
+    <div class="hero-card">
+        <h1>Hi, I'm Abhishek Sahani</h1>
+        <div class="tagline">Frontend-Focused Full Stack Web Developer</div>
+        <div class="intro-text">
+            Building responsive and user-focused web applications with clean and maintainable code.
+        </div>
+        <p>I'm a frontend-focused full stack web developer with hands-on experience in building modern and responsive web applications using React, HTML5, CSS3, and JavaScript. I focus on creating clean, interactive, and user-friendly interfaces.</p>
+        <p>In addition to frontend work, I have practical experience in backend development using Python and Flask, working with REST APIs and databases. I enjoy building real-world projects and continuously improving my skills.</p>
+        
+        <div class="section-title">Core Skills</div>
+        <div class="skills-grid">
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">HTML5 & CSS3</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Python & Flask</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">REST APIs</span>
+        </div>
+
+        <div class="section-title">Featured Projects</div>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Sangam Music</h3>
+                <p>Full-stack music streaming app that searches YouTube & Spotify for Indian songs with mood-based recommendations.</p>
+            </div>
+            <div class="project-card">
+                <h3>Intelligent Question Generator</h3>
+                <p>Flask-based tool that extracts content from PDFs or Wikipedia to automatically create quiz questions.</p>
+            </div>
+            <div class="project-card">
+                <h3>Smart Botanical Assistant</h3>
+                <p>Plant identification, seasonal garden planning, quizzes, and conservation rewards using React & APIs.</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    © 2026 Abhishek Sahani | Built with HTML/CSS — Navigation Project
+</footer>
+
+</body>
+</html>

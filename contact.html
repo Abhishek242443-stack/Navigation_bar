@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Contact | Abhishek Sahani</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background: #f5f7fb;
+            color: #1e2a3a;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem 3rem;
+            flex: 1;
+        }
+
+        .nav-bar {
+            background: #ffffff;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.02);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e9edf2;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.75rem 2rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-menu li a {
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.7rem 1.6rem;
+            border-radius: 60px;
+            background: transparent;
+            color: #2c3e50;
+            transition: all 0.25s ease-in-out;
+        }
+
+        .nav-menu li a:hover {
+            background: #eef2f8;
+            color: #0f2b3d;
+            transform: translateY(-2px);
+        }
+
+        .nav-menu li a.active {
+            background: #e7edf8;
+            color: #1a5d8f;
+            box-shadow: inset 0 0 0 1px #cddfe7;
+        }
+
+        .hero-card {
+            background: #ffffff;
+            border-radius: 2rem;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eef2f8;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1e4663, #2c7da0);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .contact-box {
+            background: #f0f4fa;
+            border-radius: 1.5rem;
+            padding: 1.8rem;
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+
+        .contact-detail {
+            margin: 1rem 0;
+            font-size: 1.1rem;
+        }
+
+        .contact-detail a {
+            color: #2c7da0;
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 1px dashed #bdd4e7;
+        }
+
+        .contact-detail a:hover {
+            color: #1a5d8f;
+            border-bottom-style: solid;
+        }
+
+        .opportunity {
+            background: #eef2fa;
+            border-radius: 1.2rem;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            border-left: 5px solid #2c7da0;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin: 1.5rem 0;
+        }
+
+        .social-links a {
+            background: #ffffff;
+            padding: 0.5rem 1.2rem;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 500;
+            color: #1e4663;
+            border: 1px solid #cddfe7;
+            transition: all 0.2s;
+        }
+
+        .social-links a:hover {
+            background: #e7edf8;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            color: #6c7e91;
+            background: #ffffff;
+            margin-top: auto;
+            border-top: 1px solid #e9edf2;
+        }
+
+        @media (max-width: 640px) {
+            .nav-container { padding: 0.75rem 1rem; }
+            .nav-menu li a { padding: 0.5rem 1rem; font-size: 0.95rem; }
+            .hero-card { padding: 1.5rem; }
+            h1 { font-size: 1.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="nav-bar">
+    <div class="nav-container">
+        <ul class="nav-menu">
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="about.html">📖 About</a></li>
+            <li><a href="contact.html" class="active">📞 Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="page-container">
+    <div class="hero-card">
+        <h1>Let's Connect</h1>
+        <div class="opportunity">
+            ✨ Open to internships, entry-level developer roles and project-based opportunities.
+        </div>
+
+        <div class="contact-box">
+            <div class="contact-detail">
+                📧 Email: <a href="mailto:abhishek242443@gmail.com">abhishek242443@gmail.com</a>
+            </div>
+            <div class="contact-detail">
+                💼 Portfolio: <a href="https://abhi930941.github.io/Portfolio/">https://abhi930941.github.io/Portfolio/</a>
+            </div>
+        </div>
+
+        <p>I'm actively looking for opportunities where I can contribute as a frontend-focused developer. Whether it's a full-time role, internship, or freelance project — feel free to reach out. I'm based in Mumbai, India and open to remote or hybrid collaborations.</p>
+        
+        <div class="social-links">
+            <a href="https://abhi930941.github.io/Portfolio/">GitHub Portfolio</a>
+        </div>
+    </div>
+</main>
+
+<footer>
+    © 2026 Abhishek Sahani | Built with HTML/CSS — Navigation Project
+</footer>
+
+</body>
+</html>

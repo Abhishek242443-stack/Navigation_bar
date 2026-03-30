@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>About | Abhishek Sahani</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background: #f5f7fb;
+            color: #1e2a3a;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.5rem 2rem 3rem;
+            flex: 1;
+        }
+
+        .nav-bar {
+            background: #ffffff;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04), 0 2px 4px rgba(0, 0, 0, 0.02);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e9edf2;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.75rem 2rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-menu li a {
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 0.7rem 1.6rem;
+            border-radius: 60px;
+            background: transparent;
+            color: #2c3e50;
+            transition: all 0.25s ease-in-out;
+        }
+
+        .nav-menu li a:hover {
+            background: #eef2f8;
+            color: #0f2b3d;
+            transform: translateY(-2px);
+        }
+
+        .nav-menu li a.active {
+            background: #e7edf8;
+            color: #1a5d8f;
+            box-shadow: inset 0 0 0 1px #cddfe7;
+        }
+
+        .hero-card {
+            background: #ffffff;
+            border-radius: 2rem;
+            padding: 2.5rem;
+            margin-top: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eef2f8;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #1e4663, #2c7da0);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #1e4663;
+            margin: 1.5rem 0 1rem;
+            border-bottom: 3px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+        }
+
+        .info-block {
+            background: #f8fafd;
+            border-radius: 1.2rem;
+            padding: 1.2rem;
+            margin: 1rem 0;
+            border-left: 4px solid #5b8cbc;
+        }
+
+        .info-block p {
+            margin: 0.4rem 0;
+        }
+
+        .grid-2col {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .grid-item {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .skill-cat {
+            font-weight: 700;
+            color: #1e4663;
+            margin-top: 1rem;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.3rem;
+        }
+        .skill-tag {
+            background: #f0f4fa;
+            padding: 0.3rem 0.9rem;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            color: #2c5a7a;
+            border: 1px solid #e2e8f0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.85rem;
+            color: #6c7e91;
+            background: #ffffff;
+            margin-top: auto;
+            border-top: 1px solid #e9edf2;
+        }
+
+        @media (max-width: 640px) {
+            .nav-container { padding: 0.75rem 1rem; }
+            .nav-menu li a { padding: 0.5rem 1rem; font-size: 0.95rem; }
+            .hero-card { padding: 1.5rem; }
+            h1 { font-size: 1.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="nav-bar">
+    <div class="nav-container">
+        <ul class="nav-menu">
+            <li><a href="index.html">🏠 Home</a></li>
+            <li><a href="about.html" class="active">📖 About</a></li>
+            <li><a href="contact.html">📞 Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="page-container">
+    <div class="hero-card">
+        <h1>About Me</h1>
+        <div class="info-block">
+            <p><strong>Hello! I’m a Frontend-Focused Full Stack Web Developer.</strong></p>
+            <p>I am a frontend-focused full stack web developer with hands-on experience in building modern and responsive web applications. My primary strength lies in frontend development using React, along with HTML5, CSS3, and JavaScript, where I focus on creating clean, interactive, and user-friendly interfaces.</p>
+            <p>In addition to frontend work, I have practical experience in backend development using Python and Flask, working with REST APIs and databases. I enjoy building real-world projects and continuously improving my skills to grow as a frontend-oriented web developer, while also being capable of contributing effectively to backend development when required.</p>
+        </div>
+
+        <div class="section-title">Skills & Expertise</div>
+        <div class="grid-2col">
+            <div class="grid-item">
+                <div class="skill-cat">Frontend</div>
+                <div class="skill-tags">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React.js</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">Bootstrap</span>
+                </div>
+                <div class="skill-cat">Backend (Supporting)</div>
+                <div class="skill-tags">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Flask</span>
+                    <span class="skill-tag">REST APIs</span>
+                </div>
+            </div>
+            <div class="grid-item">
+                <div class="skill-cat">Database</div>
+                <div class="skill-tags">
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">SQLite</span>
+                </div>
+                <div class="skill-cat">Tools & Platforms</div>
+                <div class="skill-tags">
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">Render</span>
+                    <span class="skill-tag">APIs</span>
+                </div>
+                <div class="skill-cat">Other Software</div>
+                <div class="skill-tags">
+                    <span class="skill-tag">Power BI</span>
+                    <span class="skill-tag">MS Excel</span>
+                    <span class="skill-tag">Tally Prime</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title">Education</div>
+        <div class="info-block">
+            <p><strong>Bachelor of Science in Information Technology</strong> — Mumbai University (2022-2025) | CGPI: 9.83/10</p>
+            <p><strong>Higher Secondary Education (12th Grade)</strong> — B.N.N. College (2020-2022) | Mathematics, Physics, Chemistry, Biology</p>
+            <p><strong>Secondary Education (10th Grade)</strong> — Bal Vindya Niketan High School (2019-2020) | Percentage: 86.80%</p>
+        </div>
+
+        <div class="section-title">Certifications</div>
+        <div class="info-block">
+            <p><strong>Full Stack Web Development</strong> — NoviTech & Pantech.ai</p>
+            <p><strong>SQL</strong> — Satish Dhawale | <strong>Artificial Intelligence</strong> — Pantech.ai | <strong>Python</strong> — Simplilearn SkillUp</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    © 2026 Abhishek Sahani | Built with HTML/CSS — Navigation Demo
+</footer>
+
+</body>
+</html>
